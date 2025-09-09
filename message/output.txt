@@ -1,0 +1,32 @@
+0907111111
+7
+10/3/2015
+18:20:26
+0907222222
+1
+10/3/2015
+19:20:45
+0907333333
+7
+10/3/2015
+13:24:16
+0907111111
+7
+22/3/2015
+18:30:11
+0907444444
+2
+21/4/2015
+19:20:45
+0907444444
+1
+22/4/2015
+07:00:00
+Ma so duoc binh chon nhieu nhat: 7
+So dien thoai nhan tin nhieu nhat: 0907111111
+Ngay co nhieu nguoi nhan tin nhat: 10/3/2015
+Thoi diem co nhieu nguoi binh chon nhat: 19:20:45
+Top 10 ma so duoc binh chon nhieu nhat: 
+Top 1: 7
+Top 2: 1
+Top 3: 2
